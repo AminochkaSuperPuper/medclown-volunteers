@@ -430,21 +430,17 @@ main > article.desktop, main > article.mobile { max-width: none; }
   #tasks-m .style-138 { font-size: min(2.3125rem, 9.2vw); }
   #tasks-m .task-card {
     grid-template-columns: minmax(0, 1fr) 30%;
-    grid-template-rows: auto auto 1fr auto;
+    grid-template-rows: 1.25rem 4.5rem 1fr auto;
     align-content: stretch;
     column-gap: .5rem;
     row-gap: .4375rem;
     padding: 1.32rem;
   }
-  #tasks-m .task-mode { font-size: .875rem; align-self: end; }
+  #tasks-m .task-mode { font-size: .875rem; align-self: start; }
   #tasks-m .task-name { font-size: min(2rem, 8vw); align-self: start; }
   #tasks-m .task-drawing { width: min(100%, 5.6rem); justify-self: end; }
   #tasks-m .task-description { margin-top: .75rem; line-height: 1.36; }
   #tasks-m .task-action { align-self: end; margin-top: .75rem; padding: 0; }
-  .mobile > [data-name="Первый экран"] { padding-top: .75rem; }
-  .mobile header[data-name="Шапка сайта"] {
-    position: relative; inset: auto; transform: none; width: 100%;
-  }
   #tasks-m [data-direction="Фотография"] .task-drawing { scale: 1.09; }
   .new-drawing img { inset: 0; width: 100%; height: 100%; object-fit: contain; }
 }
